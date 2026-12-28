@@ -1,13 +1,16 @@
 ---
-title: "My Fantasy Football RAG Had a Retrieval Problem, Not a Chunking Problem"
+title: "Fantasy Football Tools, Part 1: A Retrieval Problem, Not a Chunking Problem"
 description: "I built a small retrieval-augmented generation (RAG) app over a season of NFL data, then scored it with 20 questions. The failures weren't where I expected."
 pubDatetime: 2026-12-29T12:00:00-05:00
 tags:
+  - fantasy-football
   - ai
   - rag
   - azure
   - dotnet
 ---
+
+This is the first post in a series about building fantasy football tools. I'm starting with a question-and-answer app over a season of stats and articles.
 
 I wanted to learn retrieval-augmented generation (RAG) by building something instead of just reading about it. I picked fantasy football because I'd stay interested, there's plenty of data, and I can tell when an answer is wrong.
 
@@ -74,5 +77,13 @@ My vector field also got created wrong. I used `ReadOnlyMemory<float>`, and the 
 ## Takeaway
 
 Break your eval down by question type before you touch anything. A single score of 60% told me very little. Seeing comparisons go 0 for 5 told me where to look.
+
+## Where this series goes
+
+1. Asking questions about a season (this post)
+2. A data pipeline for the stats, using Python and Databricks, with projections
+3. An assistant for lineup, trade and draft decisions, built on Microsoft Agent Framework
+
+Parts 2 and 3 aren't built yet, so I'm not promising dates. Comparing two players is probably where part 3 starts.
 
 If you've solved the two-player comparison problem a different way, let me know on [X](https://x.com/Chris_Neff_Pgh).
