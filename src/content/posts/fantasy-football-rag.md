@@ -1,7 +1,7 @@
 ---
 title: "Fantasy Football Tools, Part 1: A Retrieval Problem, Not a Chunk Size Problem"
 description: "I built a small retrieval-augmented generation (RAG) app over a season of NFL data, then scored it with 20 questions. The failures weren't where I expected."
-pubDatetime: 2026-12-29T12:00:00-05:00
+pubDatetime: 2026-12-29T09:00:00-05:00
 tags:
   - fantasy-football
   - ai
@@ -81,9 +81,10 @@ Break your eval down by question type before you touch anything. A single score 
 ## Where this series goes
 
 1. Asking questions about a season (this post)
-2. A data pipeline for the stats, using Python and Databricks, with projections
-3. An assistant for lineup, trade and draft decisions, built on Microsoft Agent Framework
+2. Upgrading the code from Semantic Kernel to Microsoft Agent Framework
+3. A data pipeline for the stats, using Python and Databricks, with projections
+4. An assistant for lineup, trade and draft decisions, built on Microsoft Agent Framework
 
-Parts 2 and 3 aren't built yet, so I'm not promising dates. Comparing two players is probably where part 3 starts.
+The later posts aren't written yet, so I'm not promising dates. Comparing two players is probably where part 4 starts.
 
 If you've solved the two-player comparison problem a different way, let me know on [X](https://x.com/Chris_Neff_Pgh).
