@@ -1,5 +1,5 @@
 ---
-title: "Fantasy Football Tools, Part 1: A Retrieval Problem, Not a Chunking Problem"
+title: "Fantasy Football Tools, Part 1: A Retrieval Problem, Not a Chunk Size Problem"
 description: "I built a small retrieval-augmented generation (RAG) app over a season of NFL data, then scored it with 20 questions. The failures weren't where I expected."
 pubDatetime: 2026-12-29T12:00:00-05:00
 tags:
@@ -52,7 +52,7 @@ Before building it I set two targets: 15 of 20 questions answered correctly, and
 
 That's 12 of 20 correct on the first run.
 
-My first instinct with numbers like that is to go mess with chunk sizes. But lookups and news questions were perfect, with the right chunk at rank 1 every time. The chunks were fine.
+My first instinct with numbers like that is to go mess with chunk sizes. But lookups and news questions were perfect, with the right chunk at rank 1 every time. Chunk size wasn't the problem.
 
 The failures were all questions that needed more than one thing at once. Ask "who had more receptions, Amon-Ra St. Brown or Brock Bowers?" and all three results were St. Brown. Bowers never showed up.
 
